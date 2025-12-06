@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마스크 팩 광고 (4267px 전체 출력 버전)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 스타일 리셋 */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0; 
+            line-height: 1.6;
+            /* body 내용이 길어지면 자동으로 스크롤 활성화 */
+        }
+
+        /* 광고 컨테이너: 배경 이미지 크기에 맞춰 높이 고정 및 스크롤 보장 */
+        .ad-container {
+            max-width: 800px; 
+            height: 4267px; /* ⭐ 배경 이미지의 실제 세로 크기로 높이를 고정 (이미지가 안 잘리게 보장) */
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            position: relative;
+            
+            /* 배경 이미지 속성 */
+            background-image: url('frame-1.png');
+            /* ⭐ 배경 이미지 사이즈를 컨테이너 너비(100%)와 세로 길이(4267px)에 맞춤 */
+            background-size: 100% 4267px; 
+            background-position: top center;
+            background-repeat: no-repeat;
+        }
+
+        /* CTA 버튼 스타일 */
+        .cta-button {
+            position: absolute; 
+            bottom: 30px; /* 하단 4267px 지점에서 30px 위로 */
+            left: 50%;
+            transform: translateX(-50%); /* 중앙 정렬 */
+            
+            background-color: #ffc0cb; 
+            color: white;
+            font-size: 1.5em;
+            font-weight: 700;
+            padding: 15px 30px;
+            border-radius: 5px;
+            display: inline-block;
+            cursor: pointer;
+            box-shadow: 0 4px 0 #ff9aa2;
+            transition: background-color 0.3s;
+            width: 80%;
+            max-width: 300px;
+            text-align: center;
+            border: none;
+            z-index: 10; 
+        }
+
+        .cta-button:hover {
+            background-color: #ff9aa2;
+        }
+
+        /* 미디어 쿼리: 작은 화면 조정 (필요시 컨테이너의 max-width에 맞춰 높이 조정 고려) */
+        @media (max-width: 600px) {
+            .ad-container {
+                /* 만약 너비가 800px보다 작아지면, 세로도 비율에 맞게 줄어들어야 합니다. */
+                /* 예를 들어, 너비가 400px이 되면 높이는 2133.5px가 되어야 합니다. */
+                /* 여기서는 단순 픽셀 고정 방식을 유지하며, 반응형 처리는 생략했습니다. */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="ad-container">
+        <a href="#" class="cta-button">구매하기</a>
+    </div>
+
+</body>
+</html>
